@@ -1,0 +1,1 @@
+Fit file structure reference: [https://github.com/julianoalberto/wiki/blob/master/D00001309%20FIT%20File%20Types%20Description%20Rev%202.2.pdf](https://github.com/julianoalberto/wiki/blob/master/D00001309%20FIT%20File%20Types%20Description%20Rev%202.2.pdf)
